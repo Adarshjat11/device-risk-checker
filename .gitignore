@@ -1,0 +1,25 @@
+# Gradle & Build outputs
+.gradle/
+build/
+*/build/
+bin/
+captures/
+.cxx/
+
+# Local & IDE files
+local.properties
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+
+# Generated binaries & recordings
+*.apk
+*.aab
+*.aar
+*.ap_
+*.dex
+*.mp4
+*.zip
